@@ -11,3 +11,6 @@ console.log(payment)
 console.log(payment);
 
 console.log("latest update")
+
+//iam fixing some Bug 
+console.log("Bug fixed")
