@@ -6,3 +6,5 @@ console.log(login)
 
 const footer="Footer added"
 console.log(footer)
+const payment="integrated the payemnt getway"
+console.log(payment)
